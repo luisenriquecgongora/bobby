@@ -10,7 +10,8 @@ from typing import List
 class EngineConfig:
     SERVICE_NAME: str = "bobby-engine"
     VERSION: str = "0.2.1"  # x-release-please-version
-    HOST: str = os.getenv("HOST", "0.0.0.0")
+    # This computer only. Docker and Render set 0.0.0.0 themselves.
+    HOST: str = os.getenv("HOST", "127.0.0.1")
     PORT: int = int(os.getenv("PORT", "8000"))
     DEBUG: bool = os.getenv("DEBUG", "false").lower() in ("true", "1", "yes")
 
