@@ -124,7 +124,7 @@ pip install -r requirements.txt
 pytest
 
 # Launch FastAPI microservice on http://localhost:8000
-uvicorn src.main:app --host 0.0.0.0 --port 8000 --reload
+uvicorn src.main:app --port 8000 --reload
 
 # Option B: Docker container (<100MB RAM)
 docker compose up --build
